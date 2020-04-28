@@ -1,4 +1,4 @@
-# A number of tutorials
+# Tutorials
 This houses tutorials to help you through the basics of QuickEdit.
 
 ## A simple mission
