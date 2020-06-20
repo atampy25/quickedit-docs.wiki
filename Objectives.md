@@ -25,20 +25,11 @@ Whether the objective is secondary/optional. Secondary objectives are not requir
 ### Hidden target
 Whether the target is hidden in Instinct, ET-style. Unconscious hidden targets cannot be hidden in boxes or closets - they have the same rules as Elusive Targets.
 
-## Event-based objective
-When "Event-based" is selected in `Objective type`, this section appears. Warning: this section will be overhauled soon!
+## Flow-based objective
+When "Flow-based" is selected in `Objective type`, this section appears.
 
-### Complete on
-The event in particular to use for the objective.
-
-### Provide a target
-Add a specific target for the event.
-
-### Provide a target - Checked -> Exclusionary
-Whether to complete/fail the objective on the target match or on non-target match.
-
-### Provide a target - Checked -> Target
-The specific target for the event.
+### Flow editor
+Main article: [the Flow editor](https://github.com/hitman-resources/quickedit-docs/wiki/The-Flow-editor)
 
 ### Activate on
 When the objective should appear in the HUD. Allows "Always active" (objective is always shown), "Previous objective" (objective is shown after the previous one in the list is completed) or "Custom index" (objective is shown after the objective at position X in the list is completed).
@@ -46,11 +37,14 @@ When the objective should appear in the HUD. Allows "Always active" (objective i
 ### Objective text
 The text shown in the HUD and the objective briefing.
 
+### Objective icon
+The icon shown next to the objective text in the HUD.
+
+### Marked targets
+The targets that should be marked in Instinct and shown on the map. These targets cannot be hidden in containers while unconscious, and are treated as normal targets by the game engine.
+
 ### Exit node
 Whether the objective is an exit node. Depending on Mission Configuration, this either causes the objective to enable exits upon completion, or to enable exits when this and all other exit nodes are completed.
-
-### Failure event
-Whether the objective completes or fails upon event (and target/non-target) match.
 
 ### Hidden objective
 Whether the objective is hidden from the HUD and the mission briefing.
