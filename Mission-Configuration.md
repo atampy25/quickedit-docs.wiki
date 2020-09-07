@@ -13,6 +13,9 @@ The message shown when you click the briefing in the mission overview.
 ### Tile image
 The image shown in Destinations for the mission. Applied instantly upon uploading.
 
+### Mission display type
+Whether the mission should display as a Featured Contract or a mission. Featured Contracts can have any name you like, but objectives show up as 'complications'. With missions, a mission story codename is required.
+
 ## Gameplay Settings
 The way the game treats the mission - how it plays.
 
