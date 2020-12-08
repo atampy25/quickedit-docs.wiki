@@ -10,9 +10,12 @@ States are like modes for your objective. A single State is active at any point 
 When the player trespasses, the objective transitions to the "TimerState" State. Rather than listening for the player trespassing like the "Start" State, TimerState starts a 60 second timer, after which it fails the objective.
 
 ## Events
-Events 'listen' for when events happen in-game. If the event they are assigned happens, they check any Conditions they are given. If those are also true, the event performs the action it is given.
+Events 'listen' for when events happen in-game. If the event they are assigned happens, they run through any Listeners they have, checking any Conditions they are given. If those are also true, the Listener performs the action it is given. As soon as a Listener is satisfied, the Event stops running and performs the action.
 
 ![A Flow configuration](https://hitman-resources.github.io/doc-images/5.png)
+
+## Listeners
+Listeners are connected to Events, and have Conditions and an Action. If all conditions are satisfied when a Listener is activated, the Action is run.
 
 ## Timers
 Timers are a simpler kind of Event. They trigger their assigned action as soon as the amount of seconds they are assigned passes. To restrict a Timer from starting automatically, connect the timer to a separate State and transition to that State when you want the timer to start
