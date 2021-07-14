@@ -2,7 +2,7 @@
 The Flow editor is very powerful, allowing almost any objective you want to be created. However, it can be difficult to understand for new users. This guide explains how it works and gives a few examples.
 
 ## States
-The Flow editor starts off with a single State called "Start". "Start" is a state that the Hitman 2 engine automatically starts running at the start of the game.
+The Flow editor starts off with a single State called "Start". "Start" is a state that the Hitman engine automatically starts running at the start of the game.
 
 States are like modes for your objective. A single State is active at any point in time. Events and Timers only run when their State is active. For example, if you wanted to start a 60 second timer after the player trespassed, you would use the following configuration:
 ![A Flow configuration](https://hitman-resources.github.io/doc-images/4.png)
@@ -23,7 +23,7 @@ Timers are a simpler kind of Event. They trigger their assigned action as soon a
 **Note**: A timer connected to the Start State starts running as soon as the intro cutscene begins. To have it start when the mission begins, like in escalations, connect the timer to a separate State and transition to said State on the event "Mission began", which triggers when the intro cutscene ends.
 
 ## Actions
-There are three kinds of Actions: Complete, Fail and Transition nodes. Complete and Fail nodes complete or fail the objective, with Transition nodes transitioning the objective into their assigned State.
+There are three kinds of Actions: Complete, Fail and Transition nodes. Complete and Fail nodes complete or fail the objective, with Transition nodes transition the objective into their assigned State.
 
 ## Conditions
 Conditions specify whether an event should perform its action based on certain characteristics of said event. For example, instead of wanting to complete an objective when ANY person is killed, you probably want a specific person. The Condition in this scenario is one comparing the Repo ID of the person killed to the Repo ID of the target:
